@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rubber Band Rampage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<video id="video" playsinline muted></video>
+
+<div id="menu" class="overlay">
+  <div class="card">
+    <h1>Rubber Band Rampage</h1>
+    <p>Rubber bands are raining down. Grab them, stretch them, and snap them at the glass bottles.
+       You get <b>60 seconds</b>. Every time you clear a whole row, a new (harder) row drops in.</p>
+    <ul>
+      <li><b>Pinch</b> (thumb + index finger) a falling band to grab it. They land on your head and shoulders too.</li>
+      <li><b>Pull back</b>, then <b>open your fingers</b> to fire. It flies toward where you grabbed it.</li>
+      <li>Pro move: grab a band right next to your <b>other hand's index finger</b> to hook it there, then aim with that finger.</li>
+      <li>No camera? Click a band and drag with the mouse.</li>
+    </ul>
+    <div id="status">Starting camera…</div>
+    <button id="startBtn" disabled>Start</button>
+  </div>
+</div>
+
+<div id="over" class="overlay hidden">
+  <div class="card">
+    <h2 id="overTitle">Time's up!</h2>
+    <div class="stats">
+      <div class="stat"><b id="sRows">0</b><span>Rows cleared</span></div>
+      <div class="stat"><b id="sBottles">0</b><span>Bottles broken</span></div>
+      <div class="stat"><b id="sAcc">0%</b><span>Accuracy</span></div>
+      <div class="stat"><b id="sBest">0</b><span>Best rows</span></div>
+    </div>
+    <button id="againBtn">Play again</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
